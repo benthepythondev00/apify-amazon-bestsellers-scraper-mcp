@@ -1,0 +1,15 @@
+{
+  "model": "gpt-4.1",
+  "tools": [
+    {
+      "type": "mcp",
+      "server_label": "apify_amazon_bestsellers_scraper",
+      "server_url": "https://mcp.apify.com/?actors=benthepythondev/amazon-bestsellers-scraper",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      },
+      "require_approval": "never"
+    }
+  ],
+  "input": "Fetch the top 10 Amazon Best Sellers in electronics/172541 on amazon.com and return rank, asin, title, priceText, rating, and reviewCount."
+}

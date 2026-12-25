@@ -1,0 +1,36 @@
+{
+  "name": "apify-amazon-bestsellers-scraper-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT-licensed Node.js and Python MCP stdio wrapper for Amazon Bestsellers Scraper: Full Top 100 + ASINs, No Login on Apify.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "apify-amazon-bestsellers-scraper-mcp": "./src/server.mjs"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/test_wrapper.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "amazon",
+    "amazon-bestsellers",
+    "amazon-scraper",
+    "asin",
+    "ecommerce",
+    "product-research",
+    "apify",
+    "claude",
+    "cursor"
+  ],
+  "author": "benthepythondev00",
+  "homepage": "https://apify.com/benthepythondev/amazon-bestsellers-scraper",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benthepythondev00/apify-amazon-bestsellers-scraper-mcp.git"
+  }
+}

@@ -1,0 +1,26 @@
+# Amazon Bestsellers Scraper MCP Wrapper Kit for Apify
+
+> Zero-dependency MIT-licensed Node.js and Python MCP stdio server for Amazon Bestsellers Scraper: Full Top 100 + ASINs, No Login on Apify. Extracts ranks 1 to 100 from any Amazon Best Sellers or New Releases category across 8 marketplaces (amazon.com, .co.uk, .de, .fr, .it, .es, .ca, .co.jp) with 21 structured fields per product including rank, asin, title, url, price, priceText, currency, rating, reviewCount, image, and category metadata without a browser or login.
+
+## Core Resources
+- [README](https://github.com/benthepythondev00/apify-amazon-bestsellers-scraper-mcp/blob/main/README.md): Overview, tool catalog, client configs, live sample output, and Apify pay-per-event pricing.
+- [Node.js MCP Server](https://github.com/benthepythondev00/apify-amazon-bestsellers-scraper-mcp/blob/main/src/server.mjs): Zero-dependency Node.js >= 18 stdio JSON-RPC 2.0 MCP server.
+- [Python MCP Server](https://github.com/benthepythondev00/apify-amazon-bestsellers-scraper-mcp/blob/main/python/amazon_bestsellers_apify_mcp.py): Zero-dependency Python >= 3.10 stdio JSON-RPC 2.0 MCP server.
+- [Live Sample Output](https://github.com/benthepythondev00/apify-amazon-bestsellers-scraper-mcp/blob/main/examples/live-sample-bestsellers.json): Verified live Apify dataset output from run 61jv734fI3XNL821Y (dataset bKTXzKQYiJfV5gWhL, top 5 amazon.com Headphones Best Sellers).
+- [Official MCP Registry Manifest](https://github.com/benthepythondev00/apify-amazon-bestsellers-scraper-mcp/blob/main/server.json): server.json schema 2025-12-11.
+- [Apify Actor Page](https://apify.com/benthepythondev/amazon-bestsellers-scraper): Actor documentation, input schema, and pay-per-event pricing.
+- [Companion n8n and Make Templates](https://github.com/benthepythondev00/apify-amazon-bestsellers-scraper-n8n-make-templates): Ready-to-import n8n workflows and Make.com blueprints.
+
+## MCP Tools
+- `get_amazon_bestsellers`: Fetch ranks 1 to 100 from Amazon Best Sellers or New Releases categories via URLs or category slugs across 8 marketplaces, with optional subcategory crawling.
+- `get_amazon_new_releases`: Fetch Amazon New Releases lists (`listType: "new-releases"`) to spot newly launched ASINs climbing a category.
+- `filter_bestsellers_opportunities`: Fetch a category and filter products by price range, minimum rating, maximum review count, maximum rank, or title substring for product research.
+- `summarize_category_bestsellers`: Aggregate per-category price stats (min, median, average, max), average rating, review counts, currency breakdown, and top 5 ranked ASINs.
+
+## Key Facts
+- Actor URL: https://apify.com/benthepythondev/amazon-bestsellers-scraper
+- Hosted Apify MCP: https://mcp.apify.com/?actors=benthepythondev/amazon-bestsellers-scraper
+- REST Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~amazon-bestsellers-scraper/run-sync-get-dataset-items?clean=true&format=json
+- Authentication: Authorization: Bearer <APIFY_TOKEN>
+- License: MIT
+- Last verified: 2026-12-25

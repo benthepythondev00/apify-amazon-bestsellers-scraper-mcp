@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/amazon-bestsellers-scraper",
+  "title": "Amazon Bestsellers Scraper: Full Top 100 + ASINs, No Login",
+  "description": "Extract the full top 100 ranked products from Amazon Best Sellers and New Releases categories across 8 marketplaces with ASINs, prices, ratings, and review counts via Apify.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-amazon-bestsellers-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/amazon-bestsellers-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/amazon-bestsellers-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

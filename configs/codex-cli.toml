@@ -1,0 +1,6 @@
+[mcp_servers.apify-amazon-bestsellers-scraper]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/apify-amazon-bestsellers-scraper-mcp/src/server.mjs"]
+
+[mcp_servers.apify-amazon-bestsellers-scraper.env]
+APIFY_TOKEN = "YOUR_APIFY_TOKEN"
